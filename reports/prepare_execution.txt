@@ -1,0 +1,33 @@
+{
+  "raw_rows": 273379,
+  "duplicate_rows_removed": 0,
+  "quarantined_rows": 0,
+  "analytical_rows": 273379,
+  "essential_missing_rows": 0,
+  "status_counts": {
+    "Closed": 255309,
+    "In Progress": 13833,
+    "Assigned": 2501,
+    "Pending": 1728,
+    "Open": 5,
+    "Unspecified": 3
+  },
+  "status_group_counts": {
+    "Closed": 255309,
+    "Open": 18067,
+    "Unknown": 3
+  },
+  "missing_zip": 2882,
+  "unknown_borough": 390,
+  "missing_or_invalid_coordinates": 4493,
+  "negative_duration_rows": 1728,
+  "future_closure_rows": 0,
+  "closure_parse_errors": 0,
+  "uncertain_dst_rows": 19,
+  "closed_without_usable_duration": 18,
+  "open_with_close_date": 1737,
+  "eligible_30d_rows": 271620,
+  "snapshot_utc": "2026-11-18T00:32:43.220209+00:00",
+  "source_coverage_matches": true
+}
+RESOURCE_JSON {"elapsed_seconds": 9.68, "peak_rss_mb": 835.38, "platform": "Linux; Python 3.12, isolated pinned environment"}

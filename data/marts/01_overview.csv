@@ -1,0 +1,2 @@
+total_requests,closed_requests,open_requests,canceled_requests,unknown_status_requests,closed_pct,open_pct,duration_n,median_closure_days,p90_closure_days,open_90plus,eligible_30d_n,closed_30d_pct,valid_geo_n
+273379,255309,18067,0,3,93.39012872239638,6.6087738999703705,255291,2.7732060185185183,54.934872685185184,18066,271620,81.65672630881379,268886

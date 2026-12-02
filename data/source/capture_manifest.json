@@ -1,0 +1,294 @@
+{
+  "dataset": "311 Service Requests from 2020 to Present",
+  "dataset_id": "erm2-nwe9",
+  "source_url": "https://data.cityofnewyork.us/d/erm2-nwe9",
+  "api_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json",
+  "dictionary_url": "https://data.cityofnewyork.us/api/views/erm2-nwe9/files/c5cc6926-45bb-4af3-8aab-0ee6a29bcf4d?download=true",
+  "started_at_utc": "2026-11-18T00:27:13.261971+00:00",
+  "where": "created_date >= '2024-01-01T00:00:00' AND created_date < '2026-01-01T00:00:00' AND complaint_type in ('Missed Collection','Rodent','Street Light Condition','Overgrown Tree/Branches','Dead/Dying Tree')",
+  "columns": [
+    "unique_key",
+    "created_date",
+    "closed_date",
+    "agency",
+    "agency_name",
+    "complaint_type",
+    "descriptor",
+    "status",
+    "incident_zip",
+    "borough",
+    "community_board",
+    "latitude",
+    "longitude",
+    "resolution_action_updated_date"
+  ],
+  "categories": [
+    "Missed Collection",
+    "Rodent",
+    "Street Light Condition",
+    "Overgrown Tree/Branches",
+    "Dead/Dying Tree"
+  ],
+  "page_size": 20000,
+  "source_counts_before": [
+    {
+      "complaint_type": "Dead/Dying Tree",
+      "agency": "DPR",
+      "year": "2024",
+      "requests": "10002"
+    },
+    {
+      "complaint_type": "Dead/Dying Tree",
+      "agency": "DPR",
+      "year": "2025",
+      "requests": "10473"
+    },
+    {
+      "complaint_type": "Missed Collection",
+      "agency": "DSNY",
+      "year": "2024",
+      "requests": "32936"
+    },
+    {
+      "complaint_type": "Missed Collection",
+      "agency": "DSNY",
+      "year": "2025",
+      "requests": "42977"
+    },
+    {
+      "complaint_type": "Overgrown Tree/Branches",
+      "agency": "DPR",
+      "year": "2024",
+      "requests": "22147"
+    },
+    {
+      "complaint_type": "Overgrown Tree/Branches",
+      "agency": "DPR",
+      "year": "2025",
+      "requests": "19090"
+    },
+    {
+      "complaint_type": "Rodent",
+      "agency": "DOHMH",
+      "year": "2024",
+      "requests": "39726"
+    },
+    {
+      "complaint_type": "Rodent",
+      "agency": "DOHMH",
+      "year": "2025",
+      "requests": "31312"
+    },
+    {
+      "complaint_type": "Street Light Condition",
+      "agency": "DOT",
+      "year": "2024",
+      "requests": "30881"
+    },
+    {
+      "complaint_type": "Street Light Condition",
+      "agency": "DOT",
+      "year": "2025",
+      "requests": "33835"
+    }
+  ],
+  "pages": [
+    {
+      "file": "page_001.json.gz",
+      "rows": 20000,
+      "first_key": "59888394",
+      "last_key": "60533282",
+      "payload_sha256": "2c1f494715c015e72acb3ec350dbf90ecb764e9a2df905cb31d4e0f16aa73cfa",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:30:29.662477+00:00"
+    },
+    {
+      "file": "page_002.json.gz",
+      "rows": 20000,
+      "first_key": "60533283",
+      "last_key": "61084363",
+      "payload_sha256": "985705a7d6394f4648feb07663eb655312a52fa39a5130031a2e51f7cd7c25fc",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2760533282%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:30:36.029256+00:00"
+    },
+    {
+      "file": "page_003.json.gz",
+      "rows": 20000,
+      "first_key": "61084519",
+      "last_key": "61532638",
+      "payload_sha256": "011a72cfb9a098d782c80c7a47e2e13a33233f46e8bc1f1df3100fa8e29cea15",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2761084363%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:30:47.740781+00:00"
+    },
+    {
+      "file": "page_004.json.gz",
+      "rows": 20000,
+      "first_key": "61532639",
+      "last_key": "61998082",
+      "payload_sha256": "fd546e1e45167bd3892614be3ec8886457622007615013253a12a28ee8c863ad",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2761532638%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:31:00.195594+00:00"
+    },
+    {
+      "file": "page_005.json.gz",
+      "rows": 20000,
+      "first_key": "61998083",
+      "last_key": "62472582",
+      "payload_sha256": "d036eb15455ae70cffc7a51206aa7396ffc6f25d1dcbed1756f50fa78b83342a",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2761998082%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:31:07.246405+00:00"
+    },
+    {
+      "file": "page_006.json.gz",
+      "rows": 20000,
+      "first_key": "62472587",
+      "last_key": "63010376",
+      "payload_sha256": "f82aa1d7a6e05fda9352d8504ac89130c1cc05ab02644f558acfdca4d485f863",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2762472582%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:31:12.011950+00:00"
+    },
+    {
+      "file": "page_007.json.gz",
+      "rows": 20000,
+      "first_key": "63010424",
+      "last_key": "63792935",
+      "payload_sha256": "036514f73633d3c0d109fd0bfa4de04cea6291613c02a662192f10d7bf1e0677",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2763010376%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:31:26.236535+00:00"
+    },
+    {
+      "file": "page_008.json.gz",
+      "rows": 20000,
+      "first_key": "63792956",
+      "last_key": "64456493",
+      "payload_sha256": "528b2a6e1f2b2f4f626cf7faa679fe7270ae2756d683ac3e5c276c40f568c6b9",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2763792935%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:31:40.965704+00:00"
+    },
+    {
+      "file": "page_009.json.gz",
+      "rows": 20000,
+      "first_key": "64456494",
+      "last_key": "64920991",
+      "payload_sha256": "a86796e964698d03ad06ca0713df117a3ec97bdc8d1c2c636b96f730db57d1e2",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2764456493%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:31:48.360424+00:00"
+    },
+    {
+      "file": "page_010.json.gz",
+      "rows": 20000,
+      "first_key": "64921012",
+      "last_key": "65362318",
+      "payload_sha256": "fa3184fe160d90d12507fb85f7f5363728956f8862a3c2a81ff753892cac5b60",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2764920991%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:31:59.947995+00:00"
+    },
+    {
+      "file": "page_011.json.gz",
+      "rows": 20000,
+      "first_key": "65362319",
+      "last_key": "65765997",
+      "payload_sha256": "5055e611513b20bfdf8596f09178218204293b2cdefeed70fffe99db2f9c4ea0",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2765362318%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:32:07.664482+00:00"
+    },
+    {
+      "file": "page_012.json.gz",
+      "rows": 20000,
+      "first_key": "65765998",
+      "last_key": "66190275",
+      "payload_sha256": "ec3f7c21c3331602929c9526dfcac4f1fc350368f0f0bb20abef0d0b1425b68b",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2765765997%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:32:14.799048+00:00"
+    },
+    {
+      "file": "page_013.json.gz",
+      "rows": 20000,
+      "first_key": "66190276",
+      "last_key": "66792908",
+      "payload_sha256": "6a8da79ce41c6dc0f80240cf0cafd48df4b200bbc7c6fe8c7f5f935a7796e226",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2766190275%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:32:28.064494+00:00"
+    },
+    {
+      "file": "page_014.json.gz",
+      "rows": 13379,
+      "first_key": "66792909",
+      "last_key": "67353747",
+      "payload_sha256": "c87d00ac7735db56ed5b8527b1524681e96e26f6a1b17ab3aa6d392de8e90dd0",
+      "query_url": "https://data.cityofnewyork.us/resource/erm2-nwe9.json?%24select=unique_key%2Ccreated_date%2Cclosed_date%2Cagency%2Cagency_name%2Ccomplaint_type%2Cdescriptor%2Cstatus%2Cincident_zip%2Cborough%2Ccommunity_board%2Clatitude%2Clongitude%2Cresolution_action_updated_date&%24where=created_date+%3E%3D+%272024-01-01T00%3A00%3A00%27+AND+created_date+%3C+%272026-01-01T00%3A00%3A00%27+AND+complaint_type+in+%28%27Missed+Collection%27%2C%27Rodent%27%2C%27Street+Light+Condition%27%2C%27Overgrown+Tree%2FBranches%27%2C%27Dead%2FDying+Tree%27%29+AND+unique_key+%3E+%2766792908%27&%24order=unique_key+ASC&%24limit=20000",
+      "retrieved_at_utc": "2026-11-18T00:32:31.711406+00:00"
+    }
+  ],
+  "complete": true,
+  "scope_start": "2024-01-01",
+  "scope_end_exclusive": "2026-01-01",
+  "pagination": "unique_key ASC, text keyset cursor (not random sampling)",
+  "finished_at_utc": "2026-11-18T00:32:43.220209+00:00",
+  "snapshot_local": "2026-11-17T19:32:43.220209",
+  "snapshot_utc": "2026-11-18T00:32:43.220209+00:00",
+  "source_counts_after": [
+    {
+      "complaint_type": "Dead/Dying Tree",
+      "agency": "DPR",
+      "year": "2024",
+      "requests": "10002"
+    },
+    {
+      "complaint_type": "Dead/Dying Tree",
+      "agency": "DPR",
+      "year": "2025",
+      "requests": "10473"
+    },
+    {
+      "complaint_type": "Missed Collection",
+      "agency": "DSNY",
+      "year": "2024",
+      "requests": "32936"
+    },
+    {
+      "complaint_type": "Missed Collection",
+      "agency": "DSNY",
+      "year": "2025",
+      "requests": "42977"
+    },
+    {
+      "complaint_type": "Overgrown Tree/Branches",
+      "agency": "DPR",
+      "year": "2024",
+      "requests": "22147"
+    },
+    {
+      "complaint_type": "Overgrown Tree/Branches",
+      "agency": "DPR",
+      "year": "2025",
+      "requests": "19090"
+    },
+    {
+      "complaint_type": "Rodent",
+      "agency": "DOHMH",
+      "year": "2024",
+      "requests": "39726"
+    },
+    {
+      "complaint_type": "Rodent",
+      "agency": "DOHMH",
+      "year": "2025",
+      "requests": "31312"
+    },
+    {
+      "complaint_type": "Street Light Condition",
+      "agency": "DOT",
+      "year": "2024",
+      "requests": "30881"
+    },
+    {
+      "complaint_type": "Street Light Condition",
+      "agency": "DOT",
+      "year": "2025",
+      "requests": "33835"
+    }
+  ],
+  "downloaded_rows": 273379,
+  "capture_note": "Live API is not transactional; request statuses may change during extraction."
+}

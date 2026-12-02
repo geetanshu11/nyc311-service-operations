@@ -1,0 +1,4 @@
+Final polish verification: November 18, 2026 (America/New_York).
+Fresh Python 3.12 virtual environment: pip install -r requirements.txt exited 0.
+No broken requirements found.
+SQL analysis, report generation, and pytest ran in a clean local Git clone without raw API pages.

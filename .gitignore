@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.duckdb
+*.duckdb.wal
+data/raw/
+data/processed/quarantine.parquet
+data/powerbi_requests.csv
+.env
+tmp/

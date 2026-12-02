@@ -1,0 +1,22 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "isolated_environment": true,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "duckdb": "2.0.0",
+    "pyarrow": "26.0.1",
+    "streamlit": "1.67.0",
+    "plotly": "7.1.0",
+    "pytest": "9.2.0",
+    "requests": "2.34.2",
+    "reportlab": "4.4.9",
+    "tzdata": "2026.6",
+    "openpyxl": "3.1.5"
+  },
+  "pytest_exit_code": 0,
+  "final_test_at_utc": "2026-11-18T16:43:04.921201+00:00",
+  "final_pytest_result": ".........                                                                [100%]\n9 passed in 7.45s",
+  "test_working_copy": "Clean local Git clone with raw pages and full Power BI fact CSV absent at test time"
+}

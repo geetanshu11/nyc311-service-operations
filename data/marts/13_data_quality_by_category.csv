@@ -1,0 +1,6 @@
+agency,complaint_type,requests,negative_duration_n,uncertain_dst_n,open_with_close_date_n,closed_without_duration_n,zero_duration_n,zero_duration_pct_of_valid_closures,excluded_from_30d_n,invalid_geo_n
+DSNY,Missed Collection,75913,0,1,0,1,0,0.0,1,4
+DOHMH,Rodent,71038,0,6,0,6,42360,59.974515078578506,6,316
+DOT,Street Light Condition,64716,1728,11,1737,10,1667,2.756647704722847,1748,3743
+DPR,Overgrown Tree/Branches,41237,0,1,0,1,0,0.0,3,329
+DPR,Dead/Dying Tree,20475,0,0,0,0,0,0.0,1,101

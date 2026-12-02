@@ -1,0 +1,29 @@
+// Suggested DAX: not executed in Power BI Desktop. Create each item separately.
+// Calculated table:
+Calendar = CALENDAR(DATE(2024, 1, 1), DATE(2025, 12, 31))
+
+// Calculated columns on Calendar:
+YearMonth = FORMAT('Calendar'[Date], "yyyy-MM")
+YearMonthSort = YEAR('Calendar'[Date]) * 100 + MONTH('Calendar'[Date])
+
+// Measures on Requests; flags must be imported as True/False.
+Total Requests = COUNTROWS(Requests)
+Closed Requests = CALCULATE([Total Requests], Requests[is_closed] = TRUE())
+Open Requests = CALCULATE([Total Requests], Requests[is_open] = TRUE())
+Unknown Status Requests = CALCULATE([Total Requests], Requests[status_group] = "Unknown")
+Closed Share = DIVIDE([Closed Requests], [Total Requests])
+Open Share = DIVIDE([Open Requests], [Total Requests])
+Valid Closure N = CALCULATE([Total Requests], Requests[valid_duration] = TRUE())
+Median Closure Days = IF([Valid Closure N] >= 30, MEDIAN(Requests[closure_days]))
+P90 Closure Days = IF([Valid Closure N] >= 30,
+    PERCENTILEX.INC(FILTER(Requests, Requests[valid_duration] = TRUE()), Requests[closure_days], 0.9))
+Eligible 30D N = CALCULATE([Total Requests], Requests[eligible_30d] = TRUE())
+Closed Within 30D N = CALCULATE([Total Requests], Requests[closed_within_30d] = TRUE())
+Closed Within 30D Share = IF([Eligible 30D N] >= 30, DIVIDE([Closed Within 30D N], [Eligible 30D N]))
+Open 90 Plus = CALCULATE([Open Requests], Requests[open_age_days] >= 90)
+Requests Prior Month = CALCULATE([Total Requests], DATEADD('Calendar'[Date], -1, MONTH))
+Requests Prior Year = CALCULATE([Total Requests], DATEADD('Calendar'[Date], -1, YEAR))
+Requests MoM % = DIVIDE([Total Requests] - [Requests Prior Month], [Requests Prior Month])
+Requests YoY % = DIVIDE([Total Requests] - [Requests Prior Year], [Requests Prior Year])
+// Format shares and growth as percentages. Keep closure metrics in days.
+// open_age_days uses the saved snapshot, not TODAY(). Do not turn blank durations into zero.

@@ -1,0 +1,25 @@
+agency,complaint_type,closure_band,requests
+DOHMH,Rodent,1-7 days,12852
+DOHMH,Rodent,<1 day,52934
+DOHMH,Rodent,>30-90 days,498
+DOHMH,Rodent,>7-30 days,4286
+DOHMH,Rodent,>90 days,60
+DOT,Street Light Condition,1-7 days,20464
+DOT,Street Light Condition,<1 day,8649
+DOT,Street Light Condition,>30-90 days,5192
+DOT,Street Light Condition,>7-30 days,20518
+DOT,Street Light Condition,>90 days,5649
+DPR,Dead/Dying Tree,1-7 days,4020
+DPR,Dead/Dying Tree,<1 day,1754
+DPR,Dead/Dying Tree,>30-90 days,3181
+DPR,Dead/Dying Tree,>7-30 days,3610
+DPR,Dead/Dying Tree,>90 days,4413
+DPR,Overgrown Tree/Branches,1-7 days,6643
+DPR,Overgrown Tree/Branches,<1 day,4946
+DPR,Overgrown Tree/Branches,>30-90 days,5615
+DPR,Overgrown Tree/Branches,>7-30 days,5479
+DPR,Overgrown Tree/Branches,>90 days,8616
+DSNY,Missed Collection,1-7 days,55045
+DSNY,Missed Collection,<1 day,10076
+DSNY,Missed Collection,>30-90 days,271
+DSNY,Missed Collection,>7-30 days,10520

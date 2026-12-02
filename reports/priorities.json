@@ -1,0 +1,29 @@
+[
+  {
+    "rank": 1,
+    "title": "Reconcile the aging tree-service queue",
+    "owner": "DPR operations",
+    "observed": "The two tree categories contain 13,431 open requests (74.3% of this cohort's backlog) from 22.6% of its intake. 12,991 are at least a year old. Brooklyn overgrown-tree requests have a 22.5% 30-day closure share versus 42.8% in Queens.",
+    "hypothesis": "The queue may include long-running work, differences in case severity, or stale administrative records; these data cannot distinguish them.",
+    "action": "Review the oldest Brooklyn and Queens cases with work orders and field outcomes. Start the persistent-demand review in ZIP 11234, then compare the same problem details and severity before proposing resources.",
+    "evidence": "03_agency_category; 04_backlog_aging; 06_geographic_persistence; 09_comparable_boroughs"
+  },
+  {
+    "rank": 2,
+    "title": "Audit street-light status and delayed closures",
+    "owner": "DOT operations + data steward",
+    "observed": "Street lights have 4,234 open requests and an 82.7-day P90 among valid closures. 1,728 Pending records have closure dates before creation. Manhattan's eligible 30-day closure share is 67.4%.",
+    "hypothesis": "Date/status inconsistencies could reflect linked tickets or workflow conventions; long durations may have different operational causes.",
+    "action": "Reconcile contradictory timestamps against source work orders first. Then review Manhattan cases closed after 90 days and the Bronx/Queens open queues by problem detail, repair dependency, and field completion.",
+    "evidence": "03_agency_category; 04_backlog_aging; 09_comparable_boroughs; 13_data_quality_by_category"
+  },
+  {
+    "rank": 3,
+    "title": "Investigate rising missed-collection demand",
+    "owner": "DSNY borough operations",
+    "observed": "Requests increased from 32,936 in 2024 to 42,977 in 2025 (+30.5%). ZIP 10314 rose from 633 to 1,036. All 75,913 captured requests are marked closed.",
+    "hypothesis": "Demand changes could reflect service exposure, collection practices, reporting behavior, or coding changes; recorded closure cannot establish lasting resolution.",
+    "action": "Compare repeated reports in ZIP 10314 with collection calendars, route completion and problem details. Determine whether demand growth represents repeated service gaps or changed reporting before changing staffing.",
+    "evidence": "06_geographic_persistence; 07_year_comparison; 14_zip_year_changes"
+  }
+]

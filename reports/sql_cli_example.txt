@@ -1,0 +1,11 @@
+agency          complaint_type  created_year  requests  duration_n  median_closure_days  eligible_30d_n  closed_30d_pct  prior_year_requests  prior_closed_30d_pct  volume_yoy_pct  closure_30d_change_pp
+ DOHMH                  Rodent          2024     39726       39338             0.000000           39723       97.965914                 <NA>                   NaN             NaN                    NaN
+ DOHMH                  Rodent          2025     31312       31292             0.000000           31309       99.514517                39726             97.965914      -21.180084               1.548603
+   DOT  Street Light Condition          2024     30881       28951             5.906250           29964       78.931384                 <NA>                   NaN             NaN                    NaN
+   DOT  Street Light Condition          2025     33835       31521             9.282639           33004       78.717731                30881             78.931384        9.565752              -0.213653
+   DPR         Dead/Dying Tree          2024     10002        8206            15.648611           10002       48.390322                 <NA>                   NaN             NaN                    NaN
+   DPR         Dead/Dying Tree          2025     10473        8772            26.905608           10472       43.391902                10002             48.390322        4.709058              -4.998420
+   DPR Overgrown Tree/Branches          2024     22147       17765            36.902269           22146       38.363587                 <NA>                   NaN             NaN                    NaN
+   DPR Overgrown Tree/Branches          2025     19090       13534            14.057668           19088       44.907795                22147             38.363587      -13.803224               6.544208
+  DSNY       Missed Collection          2024     32936       32936             2.235932           32936       99.851227                 <NA>                   NaN             NaN                    NaN
+  DSNY       Missed Collection          2025     42977       42976             2.308802           42976       99.483433                32936             99.851227       30.486398              -0.367794

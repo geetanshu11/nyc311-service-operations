@@ -1,0 +1,9 @@
+{
+  "health_status_code": 200,
+  "health_body": "ok",
+  "root_status_code": 200,
+  "root_has_html": true,
+  "command": "python -m streamlit run dashboard/app.py --server.address 127.0.0.1 --server.port 8501",
+  "working_copy": "clean Git clone; raw pages absent",
+  "browser_rendering_verified": false
+}

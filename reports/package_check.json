@@ -1,0 +1,13 @@
+{
+  "zip_crc_valid": true,
+  "files": 87,
+  "raw_pages": 14,
+  "sql_queries": 14,
+  "fresh_extraction_cli_exit_code": 0,
+  "fresh_extraction_total_requests": 273379,
+  "fresh_extraction_open_requests": 18067,
+  "packaged_code_matches_tested_clone": true,
+  "clean_clone_tests_passed": 9,
+  "browser_screenshots_supplied": 0,
+  "excluded_git_history_venvs_and_caches": true
+}
